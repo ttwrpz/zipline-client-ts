@@ -1,0 +1,60 @@
+{
+  "name": "@ttwrpz/zipline-client",
+  "version": "1.0.0",
+  "description": "TypeScript client for Zipline file upload API",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "zipline",
+    "upload",
+    "file-upload",
+    "api",
+    "typescript",
+    "client"
+  ],
+  "author": "Theerawat Patthawee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ttwrpz/zipline-client-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ttwrpz/zipline-client-ts/issues"
+  },
+  "homepage": "https://github.com/ttwrpz/zipline-client-ts#readme",
+  "peerDependencies": {},
+  "peerDependenciesMeta": {
+    "jszip": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@10.18.0+sha512.e804f889f1cecc40d572db084eec3e4881739f8dec69c0ff10d2d1beff9a4e309383ba27b5b750059d7f4c149535b6cd0d2cb1ed3aeb739239a4284a68f40cfa"
+}
